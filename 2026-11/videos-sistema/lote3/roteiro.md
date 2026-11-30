@@ -14,6 +14,25 @@ escrevem pelo webhook de testes e o que o sistema envia vai para um WhatsApp de 
 - Onde diz "espera encurtada": o sistema de testes demorou mais do que o vídeo mostra, com a tela parada, e o excesso
   foi cortado. Nada do que aparece foi acelerado.
 
+## 01_ia_domingo.mp4 — Domingo, loja fechada: a cliente pergunta preço e tamanho e o Agente de IA responde com a tabela da loja
+
+**20.2 s** · 1170×2532 · Flor de Maria · celular
+
+| tempo | o que acontece |
+|---|---|
+| 0:00,0–0:03,2 | começo — 3 s parados |
+| 0:03,2–0:04,4 | domingo à tarde, loja fechada. Lista de conversas |
+| 0:04,4–0:06,2 | uma cliente escreve perguntando o preço e o tamanho do vestido |
+| 0:06,2–0:12,1 | abre a conversa: a pergunta da cliente |
+| 0:12,1–0:17,2 | o Agente de IA responde sozinho, com a tabela da loja: o vestido, os tamanhos, o preço e o pagamento |
+| 0:17,2–0:20,2 | fim — 3 s parados |
+
+- Gravada num DOMINGO de verdade: a data que aparece na conversa é a do dia da gravação. A loja fictícia não abre aos domingos (o expediente cadastrado é de segunda a sábado), e por isso o Agente de IA, ligado no modo “fora do horário”, atendeu. Nada foi alterado no cadastro para a gravação.
+- A resposta é a do Agente de IA DE VERDADE da loja fictícia (“Flora”), com a tabela dela: o vestido, os tamanhos, o preço e a forma de pagamento saem do cadastro. Não é texto colado.
+- O relógio da tela (começo da tarde): a empresa fictícia foi posta num fuso onde era domingo à tarde de verdade naquele instante. A gravação foi feita no domingo, 29/11/2026, à noite no horário de Brasília.
+- Nos testes, a espera de 20 s que o Agente faz antes de responder foi pulada. A cliente é fictícia e escreve pelo webhook de testes.
+- Espera encurtada: "o Agente de IA responder" levou 14.2 s de verdade nos testes; no vídeo aparecem 4 s (a tela estava parada nesse intervalo).
+
 ## 02_agendar_pelo_card.mp4 — O atendente marca um horário pelo card e o horário aparece na Agenda
 
 **27.7 s** · 1170×2532 · Oficina do Carlos · celular
@@ -183,8 +202,4 @@ escrevem pelo webhook de testes e o que o sistema envia vai para um WhatsApp de 
 - A conversa da Lívia, sem atendente, está na fila do funil Financeiro: por isso a Sônia a vê (com o aviso de 1 mensagem não lida).
 - A lista “Funil” é uma caixa de escolha do celular: no vídeo o toque aparece e o valor muda, sem a roleta do aparelho.
 - Os clientes e as conversas são fictícios, montados no banco de testes.
-
-## Cenas ainda por gravar
-
-- **01 — A loja fechada com o Agente de IA respondendo, num domingo de verdade** — AINDA NÃO GRAVADA. Esta cena só pode ser gravada num domingo: o relógio da tela se ajusta pelo fuso, mas o dia não — e a data aparece na conversa. O lote foi gravado numa sexta-feira (27/11/2026). A cena está escrita e pronta (com uma trava: fora de um domingo ela não grava); falta gravá-la num domingo — o próximo é 29/11/2026. Quando for gravada, o vídeo `01_ia_domingo.mp4` entra nesta pasta e este roteiro é refeito com ele.
 
