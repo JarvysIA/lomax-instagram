@@ -203,3 +203,30 @@ escrevem pelo webhook de testes e o que o sistema envia vai para um WhatsApp de 
 - A lista “Funil” é uma caixa de escolha do celular: no vídeo o toque aparece e o valor muda, sem a roleta do aparelho.
 - Os clientes e as conversas são fictícios, montados no banco de testes.
 
+## 08_mensagem_programada.mp4 — Mensagem agendada pelo card: a atendente escreve, escolhe a data e a hora, e a mensagem sai no horário marcado
+
+**24.8 s** · 1170×2532 · Oficina do Carlos · celular
+
+| tempo | o que acontece |
+|---|---|
+| 0:00,0–0:03,2 | começo — 3 s parados |
+| 0:03,2–0:03,7 | conversa com o Marcelo: a atendente combinou de avisar quando o carro ficar pronto, às 15:00 |
+| 0:03,7–0:05,3 | toca no ícone do card: abre o card do atendimento, com “Mensagens programadas” |
+| 0:05,3–0:07,2 | toca em “Programar”: a janela de programar mensagem |
+| 0:07,2–0:10,2 | escreve a mensagem |
+| 0:10,2–0:11,5 | escolhe a hora: 15:00 |
+| 0:11,5–0:12,8 | escolhe a data: hoje |
+| 0:12,8–0:16,9 | toca em “Programar”: “Programada para…” — o card mostra “Sai em … 15:00” |
+| 0:16,9–0:19,9 | fecha o card e deixa a conversa aberta |
+| 0:19,9–0:21,8 | 15:00: a mensagem programada sai sozinha e aparece na conversa |
+| 0:21,8–0:24,8 | fim — 3 s parados |
+
+- A mensagem é programada DE VERDADE pela tela (card → “Programar”) e sai sozinha no horário marcado: nada foi adiantado no banco. A gravação esperou de verdade os minutos entre programar e o horário marcado, com a conversa aberta; o vídeo corta essa espera (a tela está parada) e por isso o relógio da barra do celular pula para a hora marcada.
+- A janela de programar abre com “amanhã, às 09:00” e atalhos (Amanhã, Em 7 dias, Em 10 dias, Em 30 dias). No vídeo a atendente troca para a data de hoje e a hora combinada com o cliente. Os campos de data e hora são os do próprio celular: o toque aparece e o valor muda, sem a roleta do aparelho.
+- A opção “Cancelar se o cliente responder antes” já vem ligada: se o cliente escrever antes do horário, a mensagem programada é cancelada sozinha e a equipe é avisada.
+- Quem envia é a rotina de automações do sistema, que em produção passa a cada 2 minutos (a mensagem sai em até 2 minutos depois do horário). Na gravação essa rotina também foi chamada no minuto marcado, para a mensagem sair na hora exata.
+- A mensagem é escrita com o teclado de verdade, mas depressa (a janela refaz a prévia a cada letra).
+- O teclado do celular não aparece na gravação. O cliente e a conversa são fictícios; a mensagem enviada vai para um WhatsApp de mentira.
+- Espera encurtada: "o aviso verde sumir de cima do botão de fechar" levou 2.9 s de verdade nos testes; no vídeo aparecem 1.8 s (a tela estava parada nesse intervalo).
+- Espera encurtada: "chegar o horário marcado (15:00) e a mensagem sair" levou 252.8 s de verdade nos testes; no vídeo aparecem 1.7 s (a tela estava parada nesse intervalo).
+
