@@ -16,64 +16,63 @@ escrevem pelo webhook de testes e o que o sistema envia vai para um WhatsApp de 
 
 ## 01_ia_pausada.mp4 — A equipe responde e a IA sai da conversa (“A IA está pausada nesta conversa”); depois, “Devolver para a IA”
 
-**24.6 s** · 1170×2532 · Clínica Vitalis · celular
+**24.8 s** · 1170×2532 · Clínica Vitalis · celular
 
 | tempo | o que acontece |
 |---|---|
 | 0:00,0–0:03,1 | começo — 3 s parados |
-| 0:03,1–0:04,1 | a paciente perguntou o preço da limpeza e o Agente de IA respondeu sozinho |
-| 0:04,1–0:07,4 | a atendente entra na conversa e escreve |
-| 0:07,4–0:09,5 | toca em Enviar: a resposta da equipe vai para a paciente |
-| 0:09,5–0:11,8 | aparece o aviso: “A IA está pausada nesta conversa porque a equipe respondeu.” |
-| 0:11,8–0:15,1 | toca em “Devolver para a IA”: “A IA volta a responder nesta conversa.” |
-| 0:15,1–0:18,2 | a paciente faz outra pergunta: o preço do clareamento |
-| 0:18,2–0:21,5 | quem responde, de novo, é o Agente de IA: o orçamento do clareamento |
-| 0:21,5–0:24,6 | fim — 3 s parados |
+| 0:03,1–0:04,3 | a paciente perguntou o preço da limpeza e o Agente de IA respondeu sozinho |
+| 0:04,3–0:07,4 | a atendente entra na conversa e escreve |
+| 0:07,4–0:09,8 | toca em Enviar: a resposta da equipe vai para a paciente |
+| 0:09,8–0:12,2 | aparece o aviso: “A IA está pausada nesta conversa porque a equipe respondeu.” |
+| 0:12,2–0:15,3 | toca em “Devolver para a IA”: “A IA volta a responder nesta conversa.” |
+| 0:15,3–0:18,3 | a paciente faz outra pergunta: o preço do clareamento |
+| 0:18,3–0:21,8 | quem responde, de novo, é o Agente de IA: o orçamento do clareamento |
+| 0:21,8–0:24,8 | fim — 3 s parados |
 
 - As duas respostas do Agente de IA (“Clara”) são DE VERDADE, com a tabela da clínica fictícia — a da limpeza (que já estava na conversa quando o vídeo começa, enviada minutos antes) e a do clareamento, no fim. Nada é colado.
 - A regra da pausa: quando alguém da equipe escreve na conversa, o Agente para de responder ali — durante o expediente, até o fim do dia; fora do expediente, por 30 minutos. O botão “Devolver para a IA” antecipa a volta. O aviso só aparece para a equipe; o cliente não vê nada disso.
-- O aviso “A IA está pausada nesta conversa” não aparece no mesmo instante do envio: a tela confere a pausa de minuto em minuto. Na gravação essa espera (tela parada) foi encurtada — veja “Espera encurtada”, abaixo.
+- O aviso “A IA está pausada nesta conversa” aparece logo depois do envio (cerca de 1 segundo), junto com o botão “Devolver para a IA”.
 - Nesta clínica fictícia o Agente está ligado para atender “sempre” (também no horário comercial). A gravação foi feita com a empresa num fuso onde era horário comercial naquele instante.
 - Nos testes, a espera de 20 s que o Agente faz antes de responder (para juntar mensagens seguidas) foi pulada. A paciente é fictícia e escreve pelo webhook de testes; o que a equipe e o Agente enviam vai para um WhatsApp de mentira. O teclado do celular não aparece na gravação.
-- Espera encurtada: "o aviso da pausa aparecer na tela" levou 50.4 s de verdade nos testes; no vídeo aparecem 1.6 s (a tela estava parada nesse intervalo).
-- Espera encurtada: "o Agente de IA responder" levou 9 s de verdade nos testes; no vídeo aparecem 3 s (a tela estava parada nesse intervalo).
+- Espera encurtada: "o Agente de IA responder" levou 8 s de verdade nos testes; no vídeo aparecem 3 s (a tela estava parada nesse intervalo).
 
 ## 02_programada_cancelada.mp4 — Mensagem programada cancelada sozinha: o cliente respondeu antes do horário
 
-**19.6 s** · 1170×2532 · Oficina do Carlos · celular
+**20.1 s** · 1170×2532 · Oficina do Carlos · celular
 
 | tempo | o que acontece |
 |---|---|
 | 0:00,0–0:03,1 | começo — 3 s parados |
-| 0:03,1–0:03,7 | conversa com o Gustavo: a atendente combinou de chamá-lo amanhã cedo |
-| 0:03,7–0:07,6 | abre o card: a mensagem está programada — “Sai em 18/12 09:00” |
-| 0:07,6–0:09,8 | fecha o card |
-| 0:09,8–0:11,9 | antes do horário, o cliente responde por conta própria |
-| 0:11,9–0:16,6 | abre o card de novo: a programada foi cancelada sozinha — “cancelada: o cliente respondeu em …” |
-| 0:16,6–0:19,6 | fim — 3 s parados |
+| 0:03,1–0:03,6 | conversa com o Gustavo: a atendente combinou de chamá-lo amanhã cedo |
+| 0:03,6–0:08,2 | abre o card: a mensagem está programada — “Sai em 18/12 09:00” |
+| 0:08,2–0:10,5 | fecha o card |
+| 0:10,5–0:12,5 | antes do horário, o cliente responde por conta própria |
+| 0:12,5–0:17,1 | abre o card de novo: a programada foi cancelada sozinha — “cancelada: o cliente respondeu em …” |
+| 0:17,1–0:20,1 | fim — 3 s parados |
 
 - A mensagem estava programada DE VERDADE para o dia seguinte, às 09:00, com a opção “Cancelar se o cliente responder antes” ligada (ela já vem ligada na janela de programar). Foi programada antes da gravação, pela mesma função que a tela usa, no login da atendente — o vídeo “Mensagem agendada pelo card”, do lote 3, mostra como se programa.
 - Quando o cliente escreve antes do horário, o próprio sistema cancela a programada na hora e deixa um aviso no card (“Retorno de … — cancelada: o cliente respondeu em …”), que fica ali até alguém dispensar no “X”. Nada foi mexido no banco para isso acontecer.
 - O cliente é fictício e escreve pelo webhook de testes. A gravação foi feita com a empresa num fuso onde era horário comercial naquele instante.
-- Espera encurtada: "a mensagem do cliente chegar" levou 1.8 s de verdade nos testes; no vídeo aparecem 1.2 s (a tela estava parada nesse intervalo).
+- Espera encurtada: "a mensagem do cliente chegar" levou 1.9 s de verdade nos testes; no vídeo aparecem 1.2 s (a tela estava parada nesse intervalo).
 
 ## 03_painel_por_atendente.mp4 — O Painel do dono com a tabela “Por atendente”: quem atendeu, agendou, concluiu e perdeu na semana
 
-**22.3 s** · 1170×2532 · Oficina do Carlos · celular
+**22.9 s** · 1170×2532 · Oficina do Carlos · celular
 
 | tempo | o que acontece |
 |---|---|
 | 0:00,0–0:03,5 | começo — 3 s parados (na tela: fim do dia: o dono pega o celular (lista de conversas)) |
-| 0:03,5–0:05,0 | toca em “Painel”: abre nos últimos 30 dias |
-| 0:05,0–0:07,3 | toca em “7 dias”: os números da semana |
-| 0:07,3–0:13,2 | desce até “Por atendente”: uma linha por pessoa — Juliana Alves, 10 clientes; Diego Martins, 9 clientes; Bruna Costa, 5 clientes |
-| 0:13,2–0:19,3 | arrasta a tabela para o lado: o nome fica fixo e aparecem o valor, os perdidos e quem está aguardando resposta |
-| 0:19,3–0:22,3 | fim — 3 s parados |
+| 0:03,5–0:05,8 | toca em “Painel”: abre nos últimos 30 dias |
+| 0:05,8–0:08,0 | toca em “7 dias”: os números da semana |
+| 0:08,0–0:13,7 | desce até “Por atendente”: uma linha por pessoa — Juliana Alves, 10 clientes; Diego Martins, 9 clientes; Bruna Costa, 5 clientes |
+| 0:13,7–0:19,9 | arrasta a tabela para o lado: o nome fica fixo e aparecem o valor, os perdidos e quem está aguardando resposta |
+| 0:19,9–0:22,9 | fim — 3 s parados |
 
 - A tabela “Por atendente” fica no Painel, abaixo dos quadros de números, do “Aguardando resposta da equipe” e do “Em aberto agora”. Ela só aparece quando mais de uma pessoa atende na empresa.
 - As colunas: Clientes (atendimentos novos da pessoa no período), Agend. (quantos ela agendou), Concl. (concluídos), Valor (a soma dos concluídos), Perd. (perdidos) e Aguard. (clientes esperando resposta dela AGORA — esta não depende do período).
 - No celular a tabela não cabe inteira: ela rola de lado com o nome do atendente fixo, e a própria tela avisa (“Arraste a tabela para o lado para ver todas as colunas.”). No computador as sete colunas aparecem de uma vez.
-- Detalhe visual do próprio sistema, visível no fim do vídeo: com a tabela arrastada, o título da primeira coluna encosta no da segunda e lê-se “ATENDENTENTES” (é “ATENDENTE” por cima do fim de “CLIENTES”). Os números das linhas ficam certos.
+- Com a tabela arrastada, a coluna do nome fica fixa, com uma linha fina à direita, e as outras passam por baixo dela — por isso o título da coluna “Clientes” aparece cortado nesse momento. Os números das linhas ficam inteiros.
 - Os valores aparecem abreviados no celular (R$ 919 em vez de R$ 919,00). Empresa que não registra valor nos atendimentos não vê a coluna “Valor”, e aí a tabela cabe no celular sem rolar.
 - Quem está logado é o dono (perfil Administrador), que vê a empresa inteira. Os atendimentos da semana são fictícios; as contas são feitas pelo sistema.
 - O relógio: durante a gravação a empresa fictícia foi posta num fuso onde era fim de tarde.
